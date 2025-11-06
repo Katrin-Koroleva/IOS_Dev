@@ -6,8 +6,8 @@ class ViewController: UIViewController {
 
     @IBOutlet weak var circleButton: UIButton!
     
-    let circleHeight : Double = 100
-    let circleWidth : Double = 100
+    let circleHeight : Double = 80
+    let circleWidth : Double = 80
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -16,6 +16,8 @@ class ViewController: UIViewController {
         let yCircle = Double.random(in: 0...Double(self.view.frame.height) - self.circleWidth)
         
         createCircle(x: xCircle, y: yCircle, height: self.circleHeight, width: self.circleWidth)
+        
+        self.addChengesTestFunc()
     }
 
     @IBAction func circleButtonPressed(_ sender: UIButton) {
@@ -36,6 +38,10 @@ class ViewController: UIViewController {
             alpha: 1.0 )
            
         self.circleButton.layer.backgroundColor = randomColor
+    }
+    
+    func addChengesTestFunc() {
+        print("Changes added")
     }
     
 }
